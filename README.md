@@ -21,7 +21,7 @@ As of December 2026, the verified Phoenix Trader Funding discount code is PFD �
 ## Latest Phoenix Trader Funding deal: 40% Off Daily and Spark Challenges (code PFD)
 
 - Published: 2026-11-25
-- Offer ends: 2026-12-12 17:59
+- Offer ends: 2026-12-12 17:59 (ended)
 - Offer: 40% off
 - Event: Black Friday
 - Scope: Daily Challenges, Spark Challenges
@@ -40,7 +40,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Phoenix Trader Funding deal?**
 
-**40% Off Daily and Spark Challenges (code PFD)** — published 2026-11-25. Offer ends: 2026-12-12 17:59. The offer is 40% off.
+**40% Off Daily and Spark Challenges (code PFD)** — published 2026-11-25. Offer ends: 2026-12-12 17:59 (ended). The offer is 40% off.
 
 ---
 
@@ -52,7 +52,7 @@ Total deals tracked: **25**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-11-25 | Phoenix Trader Funding: 40% Off Daily and Spark Challenges (code PFD) | 40% off | 2026-12-12 17:59 | Black Friday | [View Deal](https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-daily-spark/) |
+| 2026-11-25 | Phoenix Trader Funding: 40% Off Daily and Spark Challenges (code PFD) | 40% off | 2026-12-12 17:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-daily-spark/) |
 | 2026-11-04 | Phoenix Trader Funding: 25K Daily Starter at $119.40 - 40% Off on TFeed (code PFD) | 40% off | 2026-11-18 17:59 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-25k-daily-starter/) |
 | 2026-11-04 | Phoenix Trader Funding: 30% Off Every Classic Size on TFeed - 50K at $89.60 (code PFD) | 30% off | 2026-11-18 17:59 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-30-off-classic-tfeed/) |
 | 2026-10-15 | Phoenix Trader Funding: 40% Off Daily Seed Challenge Pricing (code PFD) | 40% off | 2026-10-31 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-daily-seed/) |
