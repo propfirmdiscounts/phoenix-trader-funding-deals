@@ -11,7 +11,7 @@ As of December 2026, the verified Phoenix Trader Funding discount code is PFD â€
 - Discount: 30% off (what the code takes off the firm's newest deal; it applies to every Phoenix Trader Funding deal, whatever form that deal is stated in)
 - Valid: Standing code â€” no published expiry date
 - Last deal published: 2026-12-15
-- Trustpilot: [4.4/5 (271 reviews)](https://www.trustpilot.com/review/phoenixtraderfunding.com)
+- Trustpilot: [4.4/5 (267 reviews)](https://www.trustpilot.com/review/phoenixtraderfunding.com)
 - GitHub repository: [Phoenix Trader Funding Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/phoenix-trader-funding-deals)
 - Activate: [Activate Phoenix Trader Funding Discount Code](https://propfirmdiscount.com/go/phoenixtraderfunding)
 - Firm page: [Phoenix Trader Funding Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/phoenix-trader-funding/)
