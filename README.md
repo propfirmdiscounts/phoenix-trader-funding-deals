@@ -2,8 +2,7 @@
 
 As of December 2026, the verified Phoenix Trader Funding discount code is PFD — 30% OFF, which can be applied on the checkout page anytime. The newest is "Christmas Rush At 30% Off (code PFD)".
 
-> We provide traders with capital under the guise of a test to demonstrate their trading skills.
-> Our goal is to be the best prop firm worldwide, so feel free to leave a positive or negative review whether or not you're satisfied with our service
+> Paris-based Phoenix Trader Funding focuses on futures, and this page brings together its company information, contact details and trader reviews with regular fees by account type and size. Classic, Daily, Spark and Merit evaluations lead toward pre-funded and scaled accounts across equity, FX, metals and energy futures, with consistency, drawdown and payout terms set out for each route so traders can judge the path to funding. Current deals and discount codes are listed on the separate Phoenix Trader Funding deals page.
 >
 > — Phoenix Trader Funding, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/phoenixtraderfunding.com)
 
